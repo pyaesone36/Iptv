@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="BZLTV MYANMAR",Ball
+https://pull.fmp.live/sla/1-6a871d886c5a23a8c2ffe6fd.m3u8?auth_key=1789407962-0-0-60f09067f979ae45df323c78133d2e28
+
 #EXTINF:-1,=====  BEINSPORT  HD =====
 http://promo.sansat.biz/images/promo/promo.mkv
 #EXTINF:-1,BEIN SPORTS NEWS
